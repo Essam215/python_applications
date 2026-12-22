@@ -1,4 +1,3 @@
-import cv2
 import numpy as np
 import scipy.io.wavfile as wavfile
 from scipy.signal import wiener

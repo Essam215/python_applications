@@ -1,5 +1,6 @@
 import cv2
 import numpy as np
+import imutils 
 
 image = cv2.imread("image.jpeg")
 
@@ -18,3 +19,8 @@ cv2.imshow("Transilation Image", transilation_image)
 
 cv2.waitKey(0)
 cv2.destroyAllWindows()
+
+
+# or 
+
+trans_image = imutils.translate(image=image, x= 30, y= 30)
